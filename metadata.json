@@ -1,0 +1,9 @@
+{
+  "name": "Al-Muhtaref | المحترف",
+  "description": "A comprehensive AI platform integrating 50+ professional AI tools for writing, design, research, and productivity.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
